@@ -24,7 +24,79 @@
 					<i class="form__validation-state fa-solid fa-circle-xmark"></i>
 				</div>
 				<p class="form__input-error">El usuario tiene que ser de 4 a 16 digitos y solo puede contener números,
+					letras y guión bajo.</p>
+			</div>
+
+			<!-- Name Field -->
+			<div class="form__wrapper" id="group__name">
+				<label for="name" class="form__label">Nombre</label>
+				<div class="form__wrapper-input">
+					<input type="text" class="form__input" name="name" id="name" placeholder="Geovanni">
+					<i class="form__validation-state fa-solid fa-circle-xmark"></i>
+				</div>
+				<p class="form__input-error">El nombre tiene que ser de 4 a 16 digitos y solo puede contener números,
 					letras y guión bajo. Sin espacios.</p>
+			</div>
+
+			<!-- Password Field -->
+			<div class="form__wrapper" id="group__password">
+				<label for="password" class="form__label">Contraseña</label>
+				<div class="form__wrapper-input">
+					<input type="password" class="form__input" name="password" id="password">
+					<i class="form__validation-state fa-solid fa-circle-xmark"></i>
+				</div>
+				<p class="form__input-error">La contraseña tiene que ser de 4 a 12 digitos.</p>
+			</div>
+
+			<!-- Confirm Password Field -->
+			<div class="form__wrapper" id="group__password2">
+				<label for="password2" class="form__label">Confirmar contraseña</label>
+				<div class="form__wrapper-input">
+					<input type="password" class="form__input" name="password2" id="password2">
+					<i class="form__validation-state fa-solid fa-circle-xmark"></i>
+				</div>
+				<p class="form__input-error">Ambas contraseñas deben ser iguales.</p>
+			</div>
+
+			<!-- Email Field -->
+			<div class="form__wrapper" id="group__email">
+				<label for="email" class="form__label">Correo Electrónico</label>
+				<div class="form__wrapper-input">
+					<input type="email" class="form__input" name="email" id="email"
+						placeholder="Ej. fernandezel_24@gmail.com">
+					<i class="form__validation-state fa-solid fa-circle-xmark"></i>
+				</div>
+				<p class="form__input-error">El correo electrónico solo puede contener letras, números, puntos, guiones
+					y guión bajo.</p>
+			</div>
+
+			<!-- Phone Field -->
+			<div class="form__wrapper" id="group__phone">
+				<label for="phone" class="form__label">Teléfono</label>
+				<div class="form__wrapper-input">
+					<input type="tel" class="form__input" name="phone" id="phone" placeholder="76759821">
+					<i class="form__validation-state fa-solid fa-circle-xmark"></i>
+				</div>
+				<p class="form__input-error">El teléfono solo puede contener números y el máximo son son 8 dígitos.</p>
+			</div>
+
+			<!-- Terms and Conditions -->
+			<div class="form__wrapper form__wrapper-terms" id="group__terms">
+				<label class="form__label">
+					<input class="form__checkbox" type="checkbox" name="terms" id="terms">
+					Acepto los Términos y Condiciones
+				</label>
+			</div>
+
+			<div class="form__message" id="form__message">
+				<p><i class="fa-solid fa-triangle-exclamation"></i> <b>Error:</b> Por favor rellena el formulario
+					correctamente. </p>
+			</div>
+
+			<!-- Submit button -->
+			<div class="form__wrapper form__wrapper--btn-send">
+				<button type="submit" class="form__btn">Enviar</button>
+				<p class="form__success-message" id="form__success-message">¡Formulario enviado existosamente!</p>
 			</div>
 		</form>
 	</main>
